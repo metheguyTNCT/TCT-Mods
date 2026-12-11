@@ -1,0 +1,317 @@
+e = campaignTrail_temp;
+
+            nct_stuff.themes[nct_stuff.selectedTheme].coloring_title = "#720F20";
+
+            nct_stuff.themes[nct_stuff.selectedTheme].coloring_window = "#AF968A";
+
+            document.getElementsByClassName("game_header")[0].style.backgroundColor = nct_stuff.themes[nct_stuff.selectedTheme].coloring_title;
+
+            $("#game_window")[0].style.backgroundColor = nct_stuff.themes[nct_stuff.selectedTheme].coloring_window;
+
+            $(".container")[0].style.backgroundColor = "#AF1F28";
+
+            document.getElementById("header").src = "https://i.imgur.com/c61WEAY.jpg";
+
+            document.body.background = "https://i.imgur.com/GGqBayZ.jpeg";
+
+            e.election_json = [{"model":"campaign_trail.election","pk":11,"fields":{"year":1960,"summary":"<p>Averell Harriman has come a long way since the bitterly contested convention of 1956, when his supporters wrenched the party’s nomination away from that fusty old warhorse John McCormack. His narrow victory over Senator Joseph McCarthy in the general election was expected to herald four renewed years of peace and prosperity under the Democratic standard; instead, the unexpected recession of 1958 effectively handed the Senate and the House to the Republicans. Battling a hostile legislature, President Harriman struggles to contain mounting crises in Europe and Asia. The growing civil rights movement may complicate things further.</p>","image_url":"https://i.imgur.com/jtGhfGm.png","winning_electoral_vote_number":269,"advisor_url":"https://i.imgur.com/1QQIhD3.jpg","recommended_reading":"<ul>\n<li><a href=https://www.chicagotribune.com/opinion/editorials/ct-edit-chicago-tribune-biden-endorsement-20200925-lnyxsb5qvrftnjjmj3rnzj33jy-story.html>Our Case For Joe Biden</a></li>\n<li><a href=https://nationalinterest.org/feature/case-trump-166808>The Case For Trump</a></li>\n<li><a href=https://www.npr.org/2020/11/18/935730100/how-biden-won-ramping-up-the-base-and-expanding-margins-in-the-suburbs>How Biden Won: Ramping Up The Base And Expanding Margins In The Suburbs</a></li>\n<li><a href=https://www.prospectmagazine.co.uk/politics/donald-trump-joe-biden-us-election-almost-win-votes-concede>Why Did Trump Almost Win?</a></li>\n<li><a href=https://www.hoover.org/research/no-evidence-voter-fraud-guide-statistical-claims-about-2020-election>No Evidence For Voter Fraud: A Guide To Statistical Claims About The 2020 Election</a></li>\n</ul>","has_visits":1,"no_electoral_majority_image":"https://i.imgur.com/UnNw2o7.jpeg"}}];e.temp_election_list = [{"id":11,"year":1960,"is_premium":0,"display_year":"1960Azure"}];e.credits = "jackreacher2975";e.global_parameter_json = [{"model":"campaign_trail.global_parameter","pk":1,"fields":{"vote_variable":1.125,"max_swing":0.12,"start_point":0.94,"candidate_issue_weight":10,"running_mate_issue_weight":3,"issue_stance_1_max":-0.71,"issue_stance_2_max":-0.3,"issue_stance_3_max":-0.125,"issue_stance_4_max":0.125,"issue_stance_5_max":0.3,"issue_stance_6_max":0.71,"global_variance":0.01,"state_variance":0.005,"question_count":24,"default_map_color_hex":"#C9C9C9","no_state_map_color_hex":"#999999"}}];e.candidate_json = [{"model":"campaign_trail.candidate","pk":105,"fields":{"first_name":"Averell","last_name":"Harriman","election":11,"party":"Democratic","state":"New York","priority":1,"description":"<p>A former career diplomat, and one-time foreign policy advisor to President Wallace, Averell Harriman was elected Governor of New York in an upset win in 1955. This provided the perfect platform for Harriman to seize the Democratic nomination the following year, ably assisted by latent prejudice against his main rival, John McCormack, on the grounds of his Catholic faith.<p><p>Harriman narrowly defeated Joseph McCarthy in the general election. Since then, however, the onset of the 1958 recession, and Khrushchev’s incessant meddling in Asia, have conspired to all but destroy Harriman’s prospects of re-election. This isn't going to be easy.</p> <br>","color_hex":"#0020c1","secondary_color_hex":null,"is_active":1,"image_url":"https://i.imgur.com/3w9BLza.png","electoral_victory_message":"<h3>From The Jaws Of Defeat</h3><p>As you watch the returns come in, you begin to realize that the unthinkable has happened. In perhaps the greatest upset in modern American politics, you have won a second term. Whether it was Lodge’s sluggish campaigning, or your sound handling of the war in Laos and the civil rights movement, you’re headed for another four years in the White House with this victory.<p><p>However, the Republicans have maintained control of the House, and will likely continue to oppose your agenda. The Senate is currently on a knife-edge, but hopefully you’ll be able to win it back.<p><p> If you can deal with Khrushchev, as well as pacifying the segregationist wing of your party, then maybe Vice-President Gore will be able to succeed you in 1964. Good luck, Mr. President!<p>","electoral_loss_message":"<h3>Stassen's Revenge</h3><p>Divided parties don’t win elections. It’s a basic rule, an intractable commandment, and as the full impact of your devastating defeat washes over you, you feel you were doomed the minute Thurmond and his pals started organizing against you. Any concessions you made to them were never going to be enough.<p><p>Then you dismiss the thought from your mind, light a cigarette, and mull over the economy. The recession was inescapable for the average voter, and that alone sealed your fate. You toss the cigarette end into the fire, where it crumples and burns like the dying embers of your failed presidency, and pour yourself another whisky.<p> ","no_electoral_majority_message":"<h3>Nemesis</h3><p>Nothing could have prepared you for this. The electoral college has been deadlocked through the machinations of Thurmond and Byrd, and their willing accomplice, Governor Barnett. A group of unpledged electors now holds more power than the millions of voters who cast their ballot on election day, in a travesty of democracy. Lodge has already declared that he will never make any kind of deal with the Southern electors. If the election goes to the House, it's likely that Lodge will emerge triumphant, as a result of the Republican majority there.<p><p>","description_as_running_mate":null,"candidate_score":1,"running_mate":false,"scrollable":false}},{"model":"campaign_trail.candidate","pk":106,"fields":{"first_name":"Henry Cabot","last_name":"Lodge","election":11,"party":"Republican","state":"Massachusetts","priority":1,"description":"<p>A Boston Brahmin and a Harvard graduate, Henry Cabot Lodge has always stood at the forefront of America’s social and intellectual elite. The ambassadorship he held under the patronage of President Stassen led to Lodge being named Secretary of State in 1954. In 1956, he reluctantly accepted calls to serve as Joseph McCarthy’s running mate.<p><p>With President Harriman’s foreign policy floundering, Lodge seeks to burnish his internationalist credentials, pledging to bring stability and order to a world in flames. However, Lodge may also have to make an effort to rebut Democratic attacks on his previous association with the discredited McCarthy and his followers  on the campaign trail.</p>","color_hex":"#c44141","secondary_color_hex":null,"is_active":1,"image_url":"https://i.imgur.com/feTMAoQ.png","electoral_victory_message":"<h3>REAL PATRIOT DUMMY EXAMPLE SWEEPS</h3>","electoral_loss_message":"<h3>Fake News?</h3>","no_electoral_majority_message":"<h3>DUMMY EXAMPLE RETURNS TO HELL</h3>","description_as_running_mate":null,"candidate_score":1,"running_mate":false,"scrollable":false}},{"model":"campaign_trail.candidate","pk":496,"fields":{"first_name":"Albert","last_name":"Gore","election":11,"party":"Democratic","state":"Tennessee","priority":1,"description":"<p>A former schoolteacher, Albert Gore was elected to represent Tennessee in the Senate in 1952. A natural choice for the vice-presidential slot in 1956, his down-at-heel southern populism nicely offsets his president’s wealth and northern background.<p><p>Gore is perceived as something of a moderate figure on racial issues, and has spent much of his time in the Naval Observatory acting as an olive branch to frustrated southerners determined to block all attempts to pass civil rights legislation. Gore recognizes that the Harriman administration is fast becoming a sinking ship in the eyes of the public, but has pledged to stand by his president, come what may.</p>","color_hex":"#0000ff","secondary_color_hex":null,"is_active":0,"image_url":"https://i.imgur.com/M0Z8D2D.png","electoral_victory_message":"<h3>REAL PATRIOT DUMMY EXAMPLE SWEEPS</h3>","electoral_loss_message":"<h3>Fake News?</h3>","no_electoral_majority_message":"<h3>DUMMY EXAMPLE RETURNS TO HELL</h3>","description_as_running_mate":"<p>A former schoolteacher, Albert Gore was elected to represent Tennessee in the Senate in 1952. A natural choice for the vice-presidential slot in 1956, his down-at-heel southern populism nicely offsets his president’s wealth and northern background.<p><p>Gore is perceived as something of a moderate figure on racial issues, and has spent much of his time in the Naval Observatory acting as an olive branch to frustrated southerners determined to block all attempts to pass civil rights legislation. Gore recognizes that the Harriman administration is fast becoming a sinking ship in the eyes of the public, but has pledged to stand by his president, come what may.</p>","candidate_score":1,"running_mate":true,"scrollable":false,"partner":"0"}},{"model":"campaign_trail.candidate","pk":497,"fields":{"first_name":"William","last_name":"Stratton","election":11,"party":"Republican","state":"Illinois","priority":1,"description":"<p>William Stratton has served as Governor of Illinois since 1953. A practical, dynamic figure, Stratton has overseen the construction of over two hundred miles of the Illinois tollway system, as well as pushing for the expansion of further public works projects in his state. As a state Governor, and a member of Congress for many years before that, Stratton brings valuable legislative experience to the ticket, and could help significantly in his home state. However, Stratton’s controversial divorce proceedings in 1949 might prove unappealing to some conservatives. There are also allegations of tax evasion floating around the Washington beltway, which Stratton himself firmly denies.</p>","color_hex":"#0000ff","secondary_color_hex":null,"is_active":0,"image_url":"https://i.imgur.com/8wQbcRS.jpeg","electoral_victory_message":"<h3>REAL PATRIOT DUMMY EXAMPLE SWEEPS</h3>","electoral_loss_message":"<h3>Fake News?</h3>","no_electoral_majority_message":"<h3>DUMMY EXAMPLE RETURNS TO HELL</h3>","description_as_running_mate":"<p>William Stratton has served as Governor of Illinois since 1953. A practical, dynamic figure, Stratton has overseen the construction of over two hundred miles of the Illinois tollway system, as well as pushing for the expansion of further public works projects in his state. As a state Governor, and a member of Congress for many years before that, Stratton brings valuable legislative experience to the ticket, and could help significantly in his home state. However, Stratton’s controversial divorce proceedings in 1949 might prove unappealing to some conservatives. There are also allegations of tax evasion floating around the Washington beltway, which Stratton himself firmly denies.</p>","candidate_score":1,"running_mate":true,"scrollable":false,"partner":"1"}},{"model":"campaign_trail.candidate","pk":498,"fields":{"first_name":"Richard","last_name":"Nixon","election":11,"party":"Republican","state":"California","priority":1,"description":"<p>Richard Nixon has served as the junior Senator from California since 1950, following a distinguished career as a lawyer and naval officer. Nixon has garnered a reputation as a staunch anti-communist, co-sponsoring the Walter-Nixon Bill, which effectively outlawed the Communist Party on American soil. As such, Nixon has a certain appeal to the millions of voters who enthusiastically supported McCarthy in 1956, and could help you shore up your conservative base, as well as driving support in the West. On the other hand, Nixon enjoys a poor relationship with the press, and old allegations that a slush fund was used to pay for Nixon’s expenses could haunt him on the campaign trail.</p>","color_hex":"#0000ff","secondary_color_hex":null,"is_active":0,"image_url":"https://i.imgur.com/nmUb5Mx.jpeg","electoral_victory_message":"<h3>REAL PATRIOT DUMMY EXAMPLE SWEEPS</h3>","electoral_loss_message":"<h3>Fake News?</h3>","no_electoral_majority_message":"<h3>DUMMY EXAMPLE RETURNS TO HELL</h3>","description_as_running_mate":"<p>Richard Nixon has served as the junior Senator from California since 1950, following a distinguished career as a lawyer and naval officer. Nixon has garnered a reputation as a staunch anti-communist, co-sponsoring the Walter-Nixon Bill, which effectively outlawed the Communist Party on American soil. As such, Nixon has a certain appeal to the millions of voters who enthusiastically supported McCarthy in 1956, and could help you shore up your conservative base, as well as driving support in the West. On the other hand, Nixon enjoys a poor relationship with the press, and old allegations that a slush fund was used to pay for Nixon’s expenses could haunt him on the campaign trail.</p>","candidate_score":1,"running_mate":true,"scrollable":false,"partner":"1"}},{"model":"campaign_trail.candidate","pk":107,"fields":{"first_name":"Ross","last_name":"Barnett/Others","election":11,"party":"Independent","state":"Alabama","priority":1,"description":"","color_hex":"#ffc800","secondary_color_hex":null,"is_active":0,"image_url":"https://i.imgur.com/do9rOk5.png","electoral_victory_message":"<h3>REAL PATRIOT DUMMY EXAMPLE SWEEPS</h3>","electoral_loss_message":"<h3>Fake News?</h3>","no_electoral_majority_message":"<h3>DUMMY EXAMPLE RETURNS TO HELL</h3>","description_as_running_mate":null,"candidate_score":1,"running_mate":false,"scrollable":false}},{"model":"campaign_trail.candidate","pk":499,"fields":{"first_name":"Clare Boothe","last_name":"Luce","election":11,"party":"Republican","state":"New York","priority":1,"description":"<p>Clare Boothe Luce served as ambassador to Italy under the auspices of President Stassen, and has developed a reputation as one of the nation’s most prominent female Republicans. Luce’s selection would certainly be a gamble; her experience as a diplomat could add further weight to Republican arguments over the weaknesses of Harriman’s foreign policy, and double down on the ticket’s appeal in the northeast. Conversely, the novelty of Luce’s gender might overshadow the Republican campaign, and it remains unclear whether voters are truly ready for a female vice president.</p>","color_hex":"#0000ff","secondary_color_hex":null,"is_active":0,"image_url":"https://i.imgur.com/GL4VpU8.jpeg","electoral_victory_message":"<h3>REAL PATRIOT DUMMY EXAMPLE SWEEPS</h3>","electoral_loss_message":"<h3>Fake News?</h3>","no_electoral_majority_message":"<h3>DUMMY EXAMPLE RETURNS TO HELL</h3>","description_as_running_mate":"<p>Clare Boothe Luce served as ambassador to Italy under the auspices of President Stassen, and has developed a reputation as one of the nation’s most prominent female Republicans. Luce’s selection would certainly be a gamble; her experience as a diplomat could add further weight to Republican arguments over the weaknesses of Harriman’s foreign policy, and double down on the ticket’s appeal in the northeast. Conversely, the novelty of Luce’s gender might overshadow the Republican campaign, and it remains unclear whether voters are truly ready for a female vice president.</p>","candidate_score":1,"running_mate":true,"scrollable":false,"partner":"1"}}];e.running_mate_json = [{"model":"campaign_trail.running_mate","pk":496,"fields":{"candidate":105,"running_mate":496}},{"model":"campaign_trail.running_mate","pk":497,"fields":{"candidate":106,"running_mate":497}},{"model":"campaign_trail.running_mate","pk":498,"fields":{"candidate":106,"running_mate":498}},{"model":"campaign_trail.running_mate","pk":499,"fields":{"candidate":106,"running_mate":499}}];
+
+campaignTrail_temp.opponents_default_json = JSON.parse("[{\"election\": 11, \"candidates\": [105, 106, 107]}]");
+
+
+campaignTrail_temp.opponents_weighted_json = JSON.parse("[{\"election\": 11, \"candidates\": [105, 106, 107]}]");
+
+
+
+quotes = ["“Conferences, at the top level, are always courteous. ” ~ Averell Harriman", '"Avid for Averell!"', "“We shall bury you.” ~ Nikita Khrushchev"]
+customquote = quotes[Math.floor((Math.random() * quotes.length))]
+corrr=`\n<h2>CAMPAIGN TRAIL SHOWCASE</h2><font id='wittyquote' size='4' color='white'><em>`+customquote+`</em></font>`
+
+next0 = function() {
+    text = "<p>In the 1948 Election, Wallace will have to make his case to the American people—and his own party—that his own brand of Progressivism is the correct path for America during these troubled times.  The Republican nominee, Harold Stassen, a veteran of World War Two, won the primary by excoriating Wallace for his alleged ‘bolshevik sympathies.’  He is the favorite to win, and his lead has only been exacerbated by the candidacy of Richard Russell in the south, running as a States Rights Democrat.<br><br><button onclick='back0()'>Back</button></p>"
+    document.getElementById("election_summary").innerHTML = text
+}
+back0 = function() {
+    text = "<p>America stands at the precipice of an election of historic significance.  After the death of Franklin D. Roosevelt in 1945 his Vice President, Henry Wallace, took up the burden of the presidency during the tumult of the end of the Second World War.  After the costly failed invasion of Japan, Wallace’s already-shaky approval ratings plummeted.  In April 1946, the red flag flew over Tokyo.  Today, the reds stand on the precipice of domination of East Asia, America’s imperial allies are unraveling at the seams, and Earth is shaken by an unspoken ideological war.<br><br><button onclick='next0()'>More</button></p>"
+    document.getElementById("election_summary").innerHTML = text
+}
+
+musicMode = () => {
+    // Initialise custom music
+ 
+    $("#music_player")[0].children[0].style.display = "none"
+    $("#music_player")[0].children[1].style.display = "none"
+ 
+    document.getElementById("modLoadReveal").style.display = "none"
+    document.getElementById("modloaddiv").style.display = "none"
+ 
+    musicBox = document.getElementById("music_player")
+    musicBox.style.display = ""
+ 
+    var trackSel;
+    e = campaignTrail_temp
+    e.selectedSoundtrack = 0
+ 
+    toTime = (seconds) => {
+        var date = new Date(null);
+        date.setSeconds(seconds);
+        return date.toISOString().substr(11, 8);
+    }
+ 
+    generateTime = () => {
+        // Get the audio element
+        var audio = document.getElementById("campaigntrailmusic");
+ 
+        timeTracker = document.createElement("div");
+        timeTracker.style = `
+  text-align:left;
+  border-style:solid;
+  border-width:3px;
+  height:150px;
+  width:200px;
+  background-color:#999999;
+  float:right;
+  padding: 10px;
+  `
+        $("#trackSelParent")[0].prepend(timeTracker);
+        $("#trackSelParent")[0].prepend(document.createElement("br"));
+ 
+        // Create a new element to display the current position of the audio
+        var positionDisplay = document.createElement("gg");
+        positionDisplay.id = "position-display";
+ 
+        // Create a new slider element to change the time
+        var timeSlider = document.createElement("input");
+        timeSlider.type = "range";
+        timeSlider.min = 0;
+        timeSlider.max = 1;
+        timeSlider.step = 0.001;
+        timeSlider.value = 0;
+        timeSlider.style.width = "200px";
+        timeSlider.id = "time-slider";
+ 
+        var pausePlay = document.createElement("button");
+        pausePlay.id = "position-display";
+        pausePlay.innerHTML = "<b>Pause</b>"
+        pausePlay.style.width = "100%";
+ 
+ 
+        pausePlay.addEventListener("click", event => {
+            event.preventDefault();
+            updatePositionDisplay();
+            let audio = document.getElementById("campaigntrailmusic");
+            if (audio.paused) {
+                audio.play();
+                event.target.innerHTML = "<b>Pause</b>";
+                return;
+            }
+            audio.pause();
+            event.target.innerHTML = "<b>Play</b>";
+            return;
+        })
+ 
+        var volumeLabel = document.createElement("gg");
+        volumeLabel.id = "volume-label";
+        volumeLabel.innerHTML = "<br><b>Volume: </b>"
+ 
+        var volumeSlider = document.createElement("input");
+        volumeSlider.type = "range";
+        volumeSlider.min = 0;
+        volumeSlider.max = 1;
+        volumeSlider.step = 0.001;
+        volumeSlider.value = 0;
+        volumeSlider.style.width = "200px";
+        volumeSlider.id = "volume-slider";
+ 
+        volumeSlider.value = audio.volume;
+ 
+        timeTracker.appendChild(pausePlay);
+        timeTracker.appendChild(document.createElement("br"));
+        timeTracker.appendChild(document.createElement("br"));
+        timeTracker.appendChild(positionDisplay);
+        timeTracker.appendChild(timeSlider);
+        timeTracker.appendChild(volumeLabel);
+        timeTracker.appendChild(volumeSlider);
+ 
+        updatePositionDisplay();
+ 
+        //for (let i = 0; i < 10; i++)
+        //timeTracker.append(document.createElement("br"));
+ 
+ 
+        // Function to update the position display
+        function updatePositionDisplay() {
+            positionDisplay.innerHTML = "<b>Time:</b> " + toTime(audio.currentTime) + "<br>";
+            timeSlider.value = audio.duration ? audio.currentTime / audio.duration : 0;
+        }
+ 
+        // Function to change the time of the audio
+        function changeTime() {
+            positionDisplay.innerHTML = "<b>Time:</b> " + toTime(audio.currentTime) + "<br>";
+            audio.currentTime = timeSlider.value * audio.duration;
+        }
+ 
+        updateVolume = event => {
+            audio.volume = event.target.value;
+        }
+ 
+        // Update the position display and slider every second
+        setInterval(updatePositionDisplay, 1000);
+ 
+        // Listen for changes to the time slider and change the time of the audio
+        timeSlider.addEventListener("input", changeTime);
+        volumeSlider.addEventListener("input", updateVolume)
+    }
+ 
+    function newMusicPlayer() {
+        trackSel = document.createElement("div");
+        trackSel.id = "trackSelParent"
+        let z = `<br><br><br><br><br><br><br><br><br><br><div id='trackSel' style="text-align:left;border-style:solid;border-width:3px;overflow-y: scroll;overflow-x: hidden;height:200px; width:400px;background-color:#999999;float:right;">`
+        z += `<b><select id='selectSoundtrack'><option value='` + soundtracks[e.selectedSoundtrack].name + `'>` + soundtracks[e.selectedSoundtrack].name + "</option>"
+        for (i in soundtracks) {
+            if (soundtracks[e.selectedSoundtrack] != soundtracks[i]) {
+                z += `<option value='` + soundtracks[i].name + `'>` + soundtracks[i].name + `</option>`
+            }
+        }
+        z += `</select></b><br><br>`
+            // <label><input type="radio" name="option" value="option1">Option 1</label><br>
+        for (i in soundtracks[e.selectedSoundtrack].tracklist) {
+            let a = soundtracks[e.selectedSoundtrack].tracklist[i]
+            let b = `<label><input class="trackSelector" type="radio" name="trackSelector" value="` + i + `">` + a.name + `</label><br>`
+            z += b
+        }
+        z += "</div><br><br>"
+        trackSel.innerHTML = z
+ 
+        // select correct song
+ 
+        musicBox.appendChild(trackSel);
+        Array.from(document.getElementById("trackSel").children).filter(f => {
+            return f.tagName == "LABEL"
+        }).map(f => f.children[0])[0].checked = true
+ 
+        // set soundtrack changer
+ 
+        soundtrackSelector = document.getElementById("selectSoundtrack")
+        soundtrackSelector.onchange = function() {
+            for (i in soundtracks) {
+                if (soundtracks[i].name == soundtrackSelector.value) {
+                    e.selectedSoundtrack = i
+                    break
+                }
+            }
+            document.getElementById("trackSelParent").remove()
+            newMusicPlayer()
+        }
+ 
+        var matches = document.querySelectorAll('.trackSelector');
+ 
+        for (match in matches) {
+            matches[match].onchange = function() {
+                audio = $("#campaigntrailmusic")[0];
+                audio.src = soundtracks[e.selectedSoundtrack].tracklist[this.value].url
+                audio.currentTime = 0
+            }
+        }
+ 
+        musicBox.children[2].loop = false
+        musicBox.children[2].src = soundtracks[e.selectedSoundtrack].tracklist[0].url
+ 
+        musicBox.children[2].onended = function() {
+            console.log("next track")
+            let selected = Number(document.querySelector('input[name="trackSelector"]:checked').value);
+            let newSel = clamp(selected + 1, soundtracks[e.selectedSoundtrack].tracklist.length - 1, 0)
+            let buttons = Array.from(document.getElementById("trackSel").children).filter(f => {
+                    return f.tagName == "LABEL"
+                }).map(f => f.children[0])
+                //let selectedIndex = buttons.map(f=>f.children[0]).map(f=>f.checked)
+            buttons[newSel].click()
+        }
+ 
+        for (w = 0; w < 7; w++) {
+            document.getElementById("trackSelParent").appendChild(document.createElement("br"))
+        }
+ 
+        generateTime();
+    }
+ 
+    clamp = function(a, max, min, overflow = true) {
+        if (overflow) {
+            return a > max ? min : a < min ? max : a;
+        }
+        return a > max ? max : a < min ? min : a;
+    }
+ 
+ 
+    // Track list
+ 
+    var soundtracks = {
+        0: {
+            name: "Hits for Harriman",
+            tracklist: [
+              {
+                "name": "On the Side of the Angels - Alfred Newman",
+                "url": "https://files.catbox.moe/h4p2b8.mp3"
+              },
+              {
+                "name": "I Concentrate On You - Ray Coniff Orchestra",
+                "url": "https://files.catbox.moe/xpb89t.mp3"
+              },
+              {
+                "name": "Nevertheless (I'm In Love With You) - The Mills Brothers",
+                "url": "https://files.catbox.moe/32aa72.mp3"
+              },
+              {
+                "name": "It's All In The Game - Tommy Edwards",
+                "url": "https://audio.jukehost.co.uk/1udFl6iBlnUXIYerniGDGyGO8pz3m8ab"
+              },
+              {
+                "name": "Take Five - The Dave Brubeck Quartet",
+                "url": "https://audio.jukehost.co.uk/Iyw0AOUb34dJQugmqoBMdr4ISxxtW6e5"
+              }
+          ]
+        },
+               1: {
+          name: "Cut Loose With Cabot",
+          tracklist: [
+            {
+               "name": "Hey, Look Me Over - Lucille Ball",
+                "url": "https://files.catbox.moe/jjmn00.mp3"
+            },
+            {
+                "name": "I Got Plenty O' Nuttin' - Sammy Davis Jr.",
+                "url": "https://files.catbox.moe/5dpo9h.mp3"
+            },
+            {
+                "name": "I'm Just A Lucky So-And-So - Tony Bennett",
+                "url": "https://files.catbox.moe/sragij.mp3"
+            },
+            {
+                "name": "What A Wonderful World - Sam Cooke",
+                "url": "https://files.catbox.moe/d8n735.mp3"
+            },
+            {
+                "name": "Billy The Kid - Marty Robbins",
+                "url": "https://files.catbox.moe/u1orho.mp3"
+            }
+         ]
+      }
+    }
+
+ 
+    // Set up new music player
+ 
+    newMusicPlayer()
+ 
+
+}
+
+  $("#game_start").click((event) => {
+    event.preventDefault();
+    $("#election_id_button").click((event) => {
+        musicMode()
+
+        setInterval(changeFontColour, 200)
+ 
+    })
+  })
